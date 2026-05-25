@@ -1,0 +1,26 @@
+## Typical .NET .gitignore
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Resharper
+_ReSharper*/
+
+# NUnit
+TestResult.xml
+
+# Package manager directories
+packages/
+
+# Publish output
+publish/
+
+# Ignore plans directory (not for source control)
+plans/
